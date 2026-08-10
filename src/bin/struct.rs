@@ -33,16 +33,15 @@ fn main() {
     println!("{:?}", circle);
 
     // Copy fields
-    let p0: Point = Point {x: 1.0, y: 2.0};
-    let p1: Point = Point {x: 3.0, ..p0};
+    let p0: Point = Point { x: 1.0, y: 2.0 };
+    let p1: Point = Point { x: 3.0, ..p0 };
 
     println!("{:?} | {:?}", p0, p1);
 
     // Mutate
-    let mut p9: Point = Point {x: 0.0, y:0.0};
+    let mut p9: Point = Point { x: 0.0, y: 0.0 };
     p9.x += 1.0;
     p9.y += 1.0;
 
     println!("{:?}", p9)
-
 }
