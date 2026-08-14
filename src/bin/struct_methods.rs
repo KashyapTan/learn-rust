@@ -32,7 +32,4 @@ fn main() {
 
     let d: f32 = p.dist_from_origin();
     println!("{:?}", d);
-
-
-
 }
